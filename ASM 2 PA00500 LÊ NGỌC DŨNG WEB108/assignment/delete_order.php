@@ -1,0 +1,15 @@
+<?php
+require_once 'auth.php';
+require_once 'db.php';
+
+$id = isset($_GET['id']) ? (int)$_GET['id'] : 0;
+
+if($id > 0) {
+    $stmt = $conn->prepare("DELETE FROM orders WHERE id = ?");
+    $stmt->bind_param("i", $id);
+    $stmt->execute();
+}
+
+header('Location: orders.php');
+exit;
+?>

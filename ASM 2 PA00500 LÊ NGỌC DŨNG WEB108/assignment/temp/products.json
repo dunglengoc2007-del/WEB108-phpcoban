@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop Dell XPS 15",
+        "category": "Laptop",
+        "price": 1500,
+        "quantity": 10,
+        "image": "",
+        "description": "Laptop cao cấp, cấu hình mạnh mẽ cho dân văn phòng và đồ họa."
+    },
+    {
+        "id": 2,
+        "name": "Iphone 15 Pro Max",
+        "category": "Mobile",
+        "price": 1200,
+        "quantity": 25,
+        "image": "iphone_15_mockup.png",
+        "description": "Điện thoại Apple mới nhất, vỏ titanium siêu bền."
+    },
+    {
+        "id": 3,
+        "name": "hải Nguyễn hoàng",
+        "category": "Laptop",
+        "price": 1233,
+        "quantity": 1,
+        "image": "1775101139_iphone18promax41703.png",
+        "description": "33"
+    }
+]
